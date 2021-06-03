@@ -1,7 +1,5 @@
 Make sure the motion capture cameras are switched on before executing Cortex.
 
-![The 3D Viewer window in Cortex](https://github.com/NCCA/VirtualProduction-GettingStarted/blob/main/pics/cortex_viewer.png)
-
 ## Starting the Live Capture Session
 On the Motion Capture machine:
 1. Run "Cortex-64 8.1.0.2017" as administrator.
@@ -18,6 +16,8 @@ On the Motion Capture machine:
 ![](https://github.com/NCCA/VirtualProduction-GettingStarted/blob/main/pics/cortex_startcapture.png)
 
 5. You might want to convince yourself that this is working - move around the camera to check the frustrum is moving in the 3D viewer. Also adjust the lens focal length (W/T) and the frustrum should adapt. 
+
+![The 3D Viewer window in Cortex](https://github.com/NCCA/VirtualProduction-GettingStarted/blob/main/pics/cortex_viewer.png)
 
 ## Troubleshooting
 1. To change the broadcast IP address click on the 3D viewer window, click "Additional 3D settings" and change the "NIC address". This is not recommended unless you know what you're doing.
